@@ -3,13 +3,13 @@ class PlexTui < Formula
 
   desc "Standalone Plex terminal UI with mpv playback"
   homepage "https://github.com/so1omon563/plex-tui"
-  url "https://files.pythonhosted.org/packages/20/06/e41a702f75c32ccfbce19914c6ab14ce316e2294835ff467419e20b02219/plex_tui-0.17.36.tar.gz"
-  sha256 "76dd2792f3090ce1e0f2d37dc2124a2da8ab955eb467dbc30ce5a22dd80f93b5"
+  url "https://files.pythonhosted.org/packages/6f/10/8e901178343f4d103f50c9e423beeaf9e8f18f13983ab5a815a2c0c980bc/plex_tui-0.17.37.tar.gz"
+  sha256 "2e5cb8b66caaf73b033c69c016ec2726edef46a6173eb7e3ca275dd6b5b59603"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/so1omon563/homebrew-plex-tui/releases/download/plex-tui-0.17.36"
-    sha256 cellar: :any, arm64_sequoia: "1f53f952abd67891b492068b624ccf8bb94d9ed577a7fc40674069b56dba5eb8"
+    root_url "https://github.com/so1omon563/homebrew-plex-tui/releases/download/plex-tui-0.17.37"
+    sha256 cellar: :any, arm64_sequoia: "1546b71f60d68ffd84bdc27d659a01d47376be0d60f9634c9c72a2e28e06e8ac"
   end
 
   depends_on "mpv"
@@ -56,8 +56,8 @@ class PlexTui < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/71/18/0b0d99f5bf164f04a7a9534c3dbdbe4d5fd2b382667685ad40c192c4d3d1/platformdirs-4.14.8.tar.gz"
-    sha256 "96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b"
+    url "https://files.pythonhosted.org/packages/d6/96/549558270586699a271a18b1111482dc3fc39baa0ef61d183e230d2c961d/platformdirs-4.14.9.tar.gz"
+    sha256 "c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"
   end
 
   resource "PlexAPI" do
@@ -100,7 +100,7 @@ class PlexTui < Formula
   end
 
   test do
-    assert_match "plex-tui 0.17.36", shell_output("#{bin}/plex-tui --version")
+    assert_match "plex-tui 0.17.37", shell_output("#{bin}/plex-tui --version")
     assert_match "plex-tui smoke ok", shell_output("#{bin}/plex-tui --smoke")
   end
 end
