@@ -3,13 +3,13 @@ class PlexTui < Formula
 
   desc "Standalone Plex terminal UI with mpv playback"
   homepage "https://github.com/so1omon563/plex-tui"
-  url "https://files.pythonhosted.org/packages/6f/10/8e901178343f4d103f50c9e423beeaf9e8f18f13983ab5a815a2c0c980bc/plex_tui-0.17.37.tar.gz"
-  sha256 "2e5cb8b66caaf73b033c69c016ec2726edef46a6173eb7e3ca275dd6b5b59603"
+  url "https://files.pythonhosted.org/packages/cb/3f/d275a2e2c678246274bc8c4a413e9b76e5b3d0d4c0f128f877c680beccb4/plex_tui-0.18.0.tar.gz"
+  sha256 "c196c1059895e4560a042630e49973b3af77a56643ff44d9e29c6bdfe5810ed1"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/so1omon563/homebrew-plex-tui/releases/download/plex-tui-0.17.37"
-    sha256 cellar: :any, arm64_sequoia: "1546b71f60d68ffd84bdc27d659a01d47376be0d60f9634c9c72a2e28e06e8ac"
+    root_url "https://github.com/so1omon563/homebrew-plex-tui/releases/download/plex-tui-0.18.0"
+    sha256 cellar: :any, arm64_sequoia: "9eafd8b596c3d0b2907d90d982bdedfae9aa5e6cc2d06d43f476c31a20873567"
   end
 
   depends_on "mpv"
@@ -26,8 +26,8 @@ class PlexTui < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "linkify-it-py" do
@@ -56,8 +56,8 @@ class PlexTui < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/d6/96/549558270586699a271a18b1111482dc3fc39baa0ef61d183e230d2c961d/platformdirs-4.14.9.tar.gz"
-    sha256 "c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"
+    url "https://files.pythonhosted.org/packages/d5/be/01f40680d6981259c43e296bcd52145da40fdeca1899878df8c744165430/platformdirs-4.14.10.tar.gz"
+    sha256 "4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
   end
 
   resource "PlexAPI" do
@@ -100,7 +100,7 @@ class PlexTui < Formula
   end
 
   test do
-    assert_match "plex-tui 0.17.37", shell_output("#{bin}/plex-tui --version")
+    assert_match "plex-tui 0.18.0", shell_output("#{bin}/plex-tui --version")
     assert_match "plex-tui smoke ok", shell_output("#{bin}/plex-tui --smoke")
   end
 end
