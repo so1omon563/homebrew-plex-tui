@@ -3,13 +3,13 @@ class PlexTui < Formula
 
   desc "Standalone Plex terminal UI with mpv playback"
   homepage "https://github.com/so1omon563/plex-tui"
-  url "https://files.pythonhosted.org/packages/cb/3f/d275a2e2c678246274bc8c4a413e9b76e5b3d0d4c0f128f877c680beccb4/plex_tui-0.18.0.tar.gz"
-  sha256 "c196c1059895e4560a042630e49973b3af77a56643ff44d9e29c6bdfe5810ed1"
+  url "https://files.pythonhosted.org/packages/34/a8/b53c147c55f562548811af40ada66be56a97e17db960f7eaf6e56d8f4e1e/plex_tui-0.20.4.tar.gz"
+  sha256 "905205ef032fd4599a8ad95668d105a1ae63c0c2f5d43159c7ee45b966fe8e98"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/so1omon563/homebrew-plex-tui/releases/download/plex-tui-0.18.0"
-    sha256 cellar: :any, arm64_sequoia: "9eafd8b596c3d0b2907d90d982bdedfae9aa5e6cc2d06d43f476c31a20873567"
+    root_url "https://github.com/so1omon563/homebrew-plex-tui/releases/download/plex-tui-0.20.4"
+    sha256 cellar: :any, arm64_sequoia: "8f739022f85b6cf449397483a1dd1e3abb8fbda58b1987602f485bb4a484933a"
   end
 
   depends_on "mpv"
@@ -31,8 +31,8 @@ class PlexTui < Formula
   end
 
   resource "linkify-it-py" do
-    url "https://files.pythonhosted.org/packages/45/98/7a1a5f31fd5c7ba93e963b168e244b8e3dd705b3d2a718e3c3307583bf57/linkify_it_py-2.2.0.tar.gz"
-    sha256 "907acd2d17ac1fbb9ddb62c8957ccbd6158cac602231a15c3b0cd1e215f03cee"
+    url "https://files.pythonhosted.org/packages/54/c2/2333d600ed21d2c2f04a829b5591c787bb86a7f3e1ad88ebf5f1c89dc77e/linkify_it_py-2.2.1.tar.gz"
+    sha256 "76dbb86d1bc02155169817394dd69a10ea62629f60be8b95070b706c6f36173e"
   end
 
   resource "markdown-it-py" do
@@ -100,7 +100,7 @@ class PlexTui < Formula
   end
 
   test do
-    assert_match "plex-tui 0.18.0", shell_output("#{bin}/plex-tui --version")
+    assert_match "plex-tui 0.20.4", shell_output("#{bin}/plex-tui --version")
     assert_match "plex-tui smoke ok", shell_output("#{bin}/plex-tui --smoke")
   end
 end
